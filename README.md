@@ -10,7 +10,7 @@ Automation framework built with Playwright + Python + pytest using Page Object M
 
 ## Applications Automated
 - **Sauce Demo** (https://www.saucedemo.com) — Login, Products, Cart, Checkout
-- **TodoMVC** (https://todomvc.com) — Add, Complete, Delete todos
+
 
 ## How to Run
 
